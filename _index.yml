@@ -1,0 +1,36 @@
+---
+indexpage:
+  title: ONTAP Mediator 文件
+  summary: ONTAP Mediator 透過提供持久且受保護的高可用性（HA）中繼資料儲存、同步節點健全狀況查詢功能以協助確定仲裁，以及作為控制器活躍度的
+    ping Proxy 來支援 ONTAP 功能。
+  keywords: mediator, ONTAP, high-availability, HA, metadata, quorum, controller,
+    liveliness, smbc, metrocluster, snapmirrror active sync
+  lead: ONTAP Mediator 透過提供高可用性（HA）中繼資料的持久且受保護儲存、協助確定仲裁的同步節點健全狀況查詢功能，以及作為控制器活躍性的 ping
+    Proxy，來支援 SnapMirror 作用中同步和 MetroCluster IP。
+  tiles:
+  - title: 開始使用
+    links:
+    - title: 了解 ONTAP Mediator
+      url: "/learn-about.html"
+    - title: 快速入門
+      url: "/quick-start.html"
+    - title: 版本資訊
+      url: "/release-notes/whats-new-in-ontap-mediator.html"
+  - title: 安裝、升級和設定
+    links:
+    - title: 安裝 ONTAP Mediator
+      url: "/install/workflow-summary.html"
+    - title: 升級 ONTAP 中介器
+      url: "/administer/upgrade-ontap-mediator-task.html"
+    - title: 使用 ONTAP Mediator 進行 SnapMirror 作用中同步和 MetroCluster IP
+      url: "/use-mediator-snapmirror-metrocluster-task.html"
+  - title: 更多資源
+    links:
+    - title: ONTAP 9 文件
+      url: https://docs.netapp.com/us-en/ontap/
+    - title: MetroCluster 文件
+      url: https://docs.netapp.com/us-en/ontap-metrocluster/
+    - title: ONTAP REST API 參考
+      url: https://docs.netapp.com/us-en/ontap-restapi/
+    - title: ONTAP CLI 參考
+      url: https://docs.netapp.com/us-en/ontap-cli/

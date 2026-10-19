@@ -1,0 +1,38 @@
+---
+sidebar: sidebar 
+permalink: install/workflow-summary.html 
+keywords: cluster, setup, set up get started, workflow, summary 
+summary: NetApp 建議您使用 System Manager 來設定新叢集。System Manager 提供了一個簡單易用的叢集設定工作流程，包括指派節點管理 IP 位址和初始化叢集。 
+---
+= ONTAP Mediator 安裝工作流程總結
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+安裝 ONTAP Mediator 包括準備安裝、提供對儲存庫的存取、下載安裝套件、驗證程式碼簽署以及安裝 ONTAP Mediator 套件。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["一"]link:prepare-install.html["準備安裝 ONTAP Mediator"]
+[role="quick-margin-para"]
+若要安裝 ONTAP Mediator，您必須確保滿足所有先決條件。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["二"]link:enable-access-repos-task.html["提供儲存庫存取"]
+[role="quick-margin-para"]
+您應該啟用對儲存庫的存取，以便 ONTAP Mediator 在安裝過程中可以存取所需的套件。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["三"]link:download-install-pkg-task.html["下載 ONTAP Mediator 安裝套件"]
+[role="quick-margin-para"]
+從 ONTAP Mediator 下載頁面下載 ONTAP Mediator 安裝套件。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-4.png["四"]link:verify-code-signature-task.html["驗證 ONTAP Mediator 安裝套件的程式碼簽署"]
+[role="quick-margin-para"]
+NetApp 建議在安裝 ONTAP Mediator 安裝套件之前驗證 ONTAP Mediator 程式碼簽署。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-5.png["五"]link:install-mediator-pkg-task.html["安裝 ONTAP Mediator 安裝套件"]
+[role="quick-margin-para"]
+下載安裝套件並在主機上執行安裝程式。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-6.png["六"]link:verify-install-task.html["驗證 ONTAP Mediator 安裝"]
+[role="quick-margin-para"]
+安裝 ONTAP Mediator 後，請確認其是否運作正常。

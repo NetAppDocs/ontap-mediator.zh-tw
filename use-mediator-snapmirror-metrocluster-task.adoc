@@ -1,0 +1,50 @@
+---
+permalink: use-mediator-snapmirror-metrocluster-task.html 
+sidebar: sidebar 
+keywords: ONTAP, mediator, SnapMirror active sync, MetroCluster IP, quorum witness, MAUSO 
+summary: 了解 ONTAP Mediator 如何監控 SnapMirror 作用中同步關係和 MetroCluster IP 組態，以及單一執行個體可以同時監控各多少個。 
+---
+= 使用 ONTAP Mediator 進行 SnapMirror 作用中同步和 MetroCluster IP
+:allow-uri-read: 
+:icons: font
+:imagesdir: ./media/
+
+
+[role="lead"]
+ONTAP Mediator 執行於第三個故障網域的 Linux 主機上，與您的 ONTAP 叢集分隔，在此為高可用度（HA）中繼資料提供持續、隔離的儲存區。ONTAP 使用此儲存區，以及 Mediator 的節點健全狀況查詢與 ping-Proxy 功能，來監控 SnapMirror 作用中同步關係與 MetroCluster IP 組態。
+
+
+NOTE: 本文件是指 ONTAP Mediator 的內部部署版本。如需 ONTAP Cloud Mediator（從 ONTAP 9.17.1 開始提供）的相關資訊，請參閱 link:https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/index.html["SnapMirror 作用中同步文件"^]。
+
+
+
+[[monitor-snapmirror-active-sync-relationships]]
+== 監控 SnapMirror 作用中同步關係
+
+SnapMirror 作用中同步使用 ONTAP Mediator 作為一致性群組中主要複本和鏡射複本的被動見證者。如果發生網路分割區或某個複本無法使用，SnapMirror 作用中同步會查詢 ONTAP Mediator 以確定哪個複本繼續提供 I/O 服務，並停止另一個複本的 I/O 服務。
+
+從 ONTAP 9.8 開始，您可以使用任何版本的 ONTAP Mediator 來監控 SnapMirror 作用中同步關係。
+
+
+NOTE: 有關單一 ONTAP Mediator 執行個體可以監控的 SnapMirror 作用中同步叢集對數量的限制，請參閱 link:https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/limits-reference.html["ONTAP SnapMirror 作用中同步的物件限制"^]。
+
+link:https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/mediator-install-task.html["設定 ONTAP 中介器以進行 SnapMirror 作用中同步"^]
+
+
+
+[[monitor-metrocluster-ip-configurations]]
+== 監控 MetroCluster IP 組態
+
+在 MetroCluster IP 組態中，ONTAP Mediator 會將有關 MetroCluster 節點的狀態資訊儲存在信箱 LUN 中，並在發生災難或特定故障情境時，透過 Mediator 輔助的自動非計畫性切換（MAUSO）來協助節點。
+
+從 ONTAP 9.19.1 和 ONTAP Mediator 1.12 開始，您可以設定一個使用 HTTPS 通訊的 ONTAP Mediator 來監控您的 MetroCluster IP 組態。當您使用 iSCSI 協定設定 ONTAP Mediator 時，您可以使用任何版本的 ONTAP Mediator 來監控 MetroCluster IP 組態。
+
+
+NOTE: 有關單一 ONTAP Mediator 執行個體可監控的 MetroCluster IP 組態數量限制，請參閱 link:https://docs.netapp.com/us-en/ontap-metrocluster/install-ip/concept_mediator_requirements.html#mediator-multiple-mccip["使用 ONTAP Mediator 監控多個 MetroCluster IP 組態"^]
+
+link:https://docs.netapp.com/us-en/ontap-metrocluster/install-ip/concept_mediator_requirements.html["設定 ONTAP Mediator 以進行 MetroCluster IP 組態"^]
+
+.相關資訊
+* link:https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/architecture-concept.html["ONTAP SnapMirror 作用中同步架構"^]
+* link:https://docs.netapp.com/us-en/ontap-metrocluster/install-ip/concept-ontap-mediator-supports-automatic-unplanned-switchover.html["了解 ONTAP Mediator 對 MetroCluster IP 組態中自動非計劃切換的支援"^]
+

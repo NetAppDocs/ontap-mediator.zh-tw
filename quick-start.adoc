@@ -1,0 +1,33 @@
+---
+permalink: quick-start.html 
+sidebar: sidebar 
+keywords: ONTAP, mediator, install, download, package 
+summary: 了解 ONTAP Mediator。 
+---
+= ONTAP Mediator 快速入門
+:allow-uri-read: 
+:icons: font
+:imagesdir: ./media/
+
+
+[role="lead"]
+若要開始使用 ONTAP Mediator，您必須安裝軟體並將其設定為與您的 ONTAP 環境搭配運作。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["一"] 安裝 ONTAP 中介器
+[role="quick-margin-para"]
+link:install/workflow-summary.html["安裝 ONTAP Mediator"] 在您的系統上，並確保滿足所有必要的相依性。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["二"] 驗證 ONTAP Mediator 安裝
+[role="quick-margin-para"]
+link:install/verify-install-task.html["確認 ONTAP Mediator 安裝成功"]透過檢查服務狀態並查看日誌，尋找任何錯誤或警告。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["三"] 為您的 ONTAP 環境設定 ONTAP Mediator
+[role="quick-margin-para"]
+根據您是否要link:use-mediator-snapmirror-metrocluster-task.html["使用 ONTAP Mediator 進行 MetroCluster IP、SnapMirror 作用中同步或兩者兼具"]，請遵循適當的組態步驟，以確保正確套用所有必要的設定。
+
+
+
+[[whats-next]]
+== 接下來呢？
+
+現在您可以使用 ONTAP Mediator 來監控 MetroCluster IP 組態、SnapMirror 作用中同步組態，或兩者皆可。如需詳細資訊，請參閱 link:https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/index.html["SnapMirror 作用中同步文件"^] 和 link:https://docs.netapp.com/us-en/ontap-metrocluster/index.html["MetroCluster 文件"^]。

@@ -1,0 +1,43 @@
+---
+permalink: administer/uninstall-mediator-task.html 
+sidebar: sidebar 
+keywords: mediator, uninstall, remove, delete 
+summary: 從主機移除 ONTAP Mediator。 
+---
+= 解除安裝 ONTAP Mediator
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+如有必要，請在中斷其與 ONTAP 的連線後，解除安裝 ONTAP Mediator。
+
+.開始之前
+您必須先中斷 ONTAP Mediator 與 ONTAP 的連線，然後才能將其移除。
+
+.關於此任務
+在安裝了 ONTAP Mediator 的 Linux 主機上執行此工作。
+
+如果無法存取此命令，您可能需要使用完整路徑執行該命令，如下例所示：
+
+`/usr/local/bin/uninstall_ontap_mediator`
+
+.步驟
+. 解除安裝 ONTAP Mediator：
++
+[source, cli]
+----
+uninstall_ontap_mediator
+----
++
+....
+ [root@mediator-host ~]# uninstall_ontap_mediator
+
+ ONTAP Mediator: Self Extracting Uninstaller
+
+ + Removing ONTAP Mediator. (Log: /tmp/ontap_mediator.GmRGdA/uninstall_ontap_mediator/remove.log)
+ + Remove successful.
+ [root@mediator-host ~]#
+....
+

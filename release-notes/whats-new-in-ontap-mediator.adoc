@@ -1,0 +1,225 @@
+---
+permalink: release-notes/whats-new-in-ontap-mediator.html 
+sidebar: sidebar 
+keywords: 'mediator, new, release, update, install, what"s new' 
+summary: ONTAP Mediator 的新功能包含在每個版本中。 
+---
+= ONTAP Mediator 的新增功能
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+ONTAP Mediator 的每個版本都會提供新的增強功能。
+
+
+NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.html["支援對照表"]。
+
+[cols="25,75"]
+|===
+
+
+| ONTAP Mediator 版本 | 增強功能 
+
+
+ a| 
+1.12.1
+ a| 
+* 支援 RHEL：
++
+** 相容：10.1 和 9.7。
+** 建議：10.2、10.0、9.8、9.6、9.4 和 8.10。
+
+
+* 支援 Rocky Linux 10.2、9.8 和 8.10。
+* 支援 Oracle Linux 10.1 和 9.8，同時支援 rhck 和 uek 核心。
+* 從 ONTAP Mediator 1.12.1 和 ONTAP 9.19.1 開始，設定了 HTTPS 的單一 ONTAP Mediator 執行個體可以同時監控以下組態：
++
+** 如果安裝在配備 8 核心 CPU 和至少 16GB RAM 的主機上，最多可安裝 10 個四節點或 5 個八節點 MetroCluster IP 組態。請參閱 link:https://docs.netapp.com/us-en/ontap-metrocluster/install-ip/concept_mediator_requirements.html#mediator-multiple-mccip["使用 ONTAP Mediator 監控多個 MetroCluster IP 組態"^]。
+** 如果安裝在具有 2 核心 CPU 的主機上，則一個四節點 MetroCluster IP 組態和一個 SnapMirror 主動同步對等關係。請參閱 link:https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/mediator-install-task.html#ontap-mediator["設定 ONTAP 中介器以進行 SnapMirror 作用中同步"^]。
+
+
+* 包含一個用於修理損壞的 SCST 安裝的新工具。安裝 ONTAP Mediator 後，您可以在 `/usr/local/bin/mediator_repair_scst`找到該工具。如果升級後的作業系統需要預設 SCST 套件中未提供的 SCST 修補程式，則可以在作業系統升級後使用該工具。
+
+
+
+
+ a| 
+1.12
+ a| 
+* 支援 RHEL：
++
+** 相容：10.1 和 9.7。
+** 建議：10.2、10.0、9.8、9.6、9.4 和 8.10。
+
+
+* 支援 Rocky Linux 10.2、9.8 和 8.10。
+* 支援 Oracle Linux 10.1 和 9.7，同時支援 rhck 和 uek 核心。
+* 從 ONTAP 9.19.1 和 ONTAP Mediator 1.12 開始，您可以設定在 MetroCluster IP 組態中使用 HTTPS 進行通訊的 ONTAP Mediator。HTTPS 透過使用 SSL/TLS 加密整個工作階段來提高安全性。您可以選擇安裝僅支援 HTTPS 的 ONTAP Mediator。如果使用此安裝方法，則不會安裝 SCST 套件。link:../install/prepare-install.html#https-iscsi-installation["深入瞭解 ONTAP Mediator 的 HTTPS 和 iSCSI 安裝選項"]。
+
+
+
+
+ a| 
+1.11
+ a| 
+* 支援 RHEL 10.1、10.0、9.7、9.6、9.4 和 8.10。
+* 支援 Rocky Linux 10.1、9.7 和 8.10。
+* 支援 Oracle Linux 10.0 和 9.6，同時支援 rhck 和 uek 核心。
+* 為 MetroCluster IP 組態新增 IPv6 支援。
+* 新增對 fapolicyd 的支援。
+
+
+
+
+ a| 
+1.10
+ a| 
+* 支援 RHEL 10.0、9.6、9.4 和 8.10。
+* 支援 Rocky Linux 10.0、9.6 和 8.10。
+* 將 Python 基礎版本從 Python 3.9 升級到 Python 3.12。
+
+
+
+
+ a| 
+1.9.1
+ a| 
+* 支援 RHEL：
++
+** 相容版本：9.3、9.1、8.9、8.7、8.6、8.5 和 8.4。
+** 建議：9.5、9.4、9.2、9.0、8.10 和 8.8。
+
+
+* 支援 Rocky Linux 9.5 和 8.10。
+* 新增用於程式碼簽署驗證的憑證。
+* 新增支援使用  `-skip-code-signature-check` 旗標來略過程式碼簽署檢查。
+* 安裝程式在偵測到過期的程式碼簽署憑證時會顯示警告。
+
+
+
+
+ a| 
+1.9
+ a| 
+* 支援 RHEL：
++
+** 相容版本：9.3、9.1、8.9、8.7、8.6、8.5 和 8.4。
+** 建議：9.5、9.4、9.2、9.0、8.10 和 8.8。
+
+
+* 支援 Rocky Linux 9.5 和 8.10。
+* RHEL 和 Rocky Linux 的 FIPS 支援。
+* 新增效能增強功能以提供更大的擴充性。
+* 改進了檔案名稱，以簡化 PKI 簽署憑證的設定。
+
+
+
+
+ a| 
+1.8
+ a| 
+* 支援 RHEL：
++
+** 相容：8.7、8.6、8.5 和 8.4。
+** 建議：9.4、9.3、9.2、9.1、9.0、8.10、8.9 和 8.8。
+
+
+* 支援 Rocky Linux 9.4 和 8.10。
+
+
+
+
+ a| 
+1.7
+ a| 
+* 支援 RHEL：
++
+** 相容：8.7、8.6、8.5 和 8.4。
+** 建議：9.3、9.2、9.1、9.0、8.9 和 8.8。
+
+
+* 支援 Rocky Linux 9.3 和 8.9。
+* 支援自簽名憑證和第三方簽章憑證中的 SAN（主題備用名稱）資料。
+
+
+
+
+ a| 
+1.6
+ a| 
+* Python 3.9 更新。
+* 支援 RHEL：
++
+** 相容：8.7、8.6、8.5 和 8.4。
+** 建議：9.2、9.1、9.0 和 8.8。
+
+
+* 支援 Rocky Linux 9.2 和 8.8。
+* 已停止對 RHEL 7.x / CentOS 所有版本的支援。
+
+
+
+
+ a| 
+1.5
+ a| 
+* 支援 RHEL 8.5、8.4、8.3、8.2、8.1、8.0、7.9、7.8、7.7 和 7.6。
+* 支援 CentOS 7.9、7.8、7.7 和 7.6。
+* 包含對 RHEL 7.x / CentOS 7.x 的棄用警告。
+* 針對大規模 SnapMirror 作用中同步系統最佳化速度。
+* 安裝程式中新增了加密程式碼簽署。
+
+
+
+
+ a| 
+1.4
+ a| 
+* 支援 RHEL 8.5、8.4、8.3、8.2、8.1、8.0、7.9、7.8、7.7 和 7.6。
+* 支援 CentOS 7.9、7.8、7.7 和 7.6。
+* 新增對基於 UFEI 韌體的安全啟動（SB）的支援。
+
+
+
+
+ a| 
+1.3
+ a| 
+* 支援 RHEL 8.3、8.2、8.1、8.0、7.9、7.8、7.7 和 7.6。
+* 支援 CentOS 7.9、7.8、7.7 和 7.6。
+
+
+
+
+ a| 
+1.2
+ a| 
+* 支援 RHEL 8.1、8.0、7.9、7.8、7.7 和 7.6。
+* 支援 CentOS 7.9、7.8、7.7 和 7.6。
+* 支援 HTTPs 信箱。
+* 適用於 ONTAP 9.8+ MCC-IP AUSO 和 SnapMirror 作用中同步 ZRTO。
+
+
+
+
+ a| 
+1.1
+ a| 
+* 支援 RHEL 8.0 和 7.6。
+* 支援 CentOS 7.6。
+* 消除對 Perl 的依賴。
+
+
+
+
+ a| 
+1.0
+ a| 
+* 支援 iSCSI 信箱。
+* 適用於 ONTAP 9.7+ MCC-IP AUSO。
+* 支援 RHEL/CentOS 7.6。
+
+
+|===

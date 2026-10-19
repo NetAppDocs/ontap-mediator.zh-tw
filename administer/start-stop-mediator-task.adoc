@@ -1,0 +1,70 @@
+---
+permalink: administer/start-stop-mediator-task.html 
+sidebar: sidebar 
+keywords: mediator, start, stop, service, systemctl 
+summary: 在主機上啟動或停止 ONTAP Mediator 和 SCST。 
+---
+= 啟動和停止 ONTAP Mediator
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+當您需要維護主機或重新啟用服務時，請停止或重新啟動 ONTAP Mediator 和 SCST。
+
+
+
+[[stop-ontap-mediator]]
+== 停止 ONTAP Mediator
+
+若要停止 ONTAP Mediator，請執行下列步驟：
+
+.步驟
+. 停止 ONTAP Mediator：
++
+[source, cli]
+----
+systemctl stop ontap_mediator
+----
+. 停止 SCST：
++
+[source, cli]
+----
+systemctl stop mediator-scst
+----
+. 停用 ONTAP Mediator 和 SCST：
++
+[source, cli]
+----
+systemctl disable ontap_mediator mediator-scst
+----
+
+
+
+
+[[start-ontap-mediator]]
+== 啟動 ONTAP 中介器
+
+若要重新啟用 ONTAP Mediator，請執行下列步驟：
+
+.步驟
+. 啟用 ONTAP Mediator 和 SCST：
++
+[source, cli]
+----
+systemctl enable ontap_mediator mediator-scst
+----
+. 啟動 SCST：
++
+[source, cli]
+----
+systemctl start mediator-scst
+----
+. 啟動 ONTAP 中介器：
++
+[source, cli]
+----
+systemctl start ontap_mediator
+----
+
