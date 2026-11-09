@@ -65,6 +65,8 @@ sidebar:
         url: "/administer/regenerate-self-signed-certificate-task.html"
       - title: 將自簽名憑證替換為受信任的憑證
         url: "/administer/replace-self-signed-certificates-task.html"
+      - title: 切換至舊版 CA 憑證通用名稱
+        url: "/administer/switch-ca-certificate-naming-task.html"
       - title: 疑難排解憑證相關問題
         url: "/administer/troubleshoot-certificate-issues-task.html"
     - title: 主機作業系統維護

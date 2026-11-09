@@ -57,6 +57,7 @@ link:https://www.netapp.com/company/legal/privacy-policy/["https://www.netapp.co
 [[ontap-mediator-for-metrocluster-ip-and-snapmirror-active-sync]]
 == 適用於 MetroCluster IP 和 SnapMirror 作用中同步的 ONTAP 中介
 
+* link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3392667["ONTAP Mediator 1.13 通知"^]
 * link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3378665["ONTAP Mediator 1.12.1 通知"^]
 * link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3364866["ONTAP Mediator 1.11 通知"^]
 * link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3351664["ONTAP Mediator 1.10 通知"^]

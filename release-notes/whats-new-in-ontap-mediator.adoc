@@ -24,15 +24,31 @@ NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.htm
 
 
  a| 
+1.13
+ a| 
+* 支援 RHEL：
++
+** 相容：10.1、9.7 和 9.5。
+** 建議：10.3、10.2、10.0、9.9、9.8、9.6、9.4 和 8.10。
+
+
+* 支援 Rocky Linux 10.2、10.1、10.0、9.8、9.7、9.6、9.4 和 8.10。
+* 支援 Oracle Linux 10.2（rhck 核心）、10.1（rhck 和 uek 核心）、10.0（uek 核心）、9.8（uek 核心）、9.7（rhck 和 uek 核心）和 9.6（rhck 核心）。
+* 自簽署 CA 憑證現在在其通用名稱中包含唯一的每次安裝識別碼，例如  `ONTAP Mediator CA 1a2b3c4d`。這可讓您向同一個 ONTAP 叢集註冊多個 ONTAP Mediator 執行個體。如果您的 ONTAP Mediator 必須與無法辨識該識別碼的 ONTAP 版本配對，您可以交換器至舊版固定的通用名稱。link:../administer/switch-ca-certificate-naming-task.html["了解如何切換至舊版 CA 憑證通用名稱"]。
+
+
+
+
+ a| 
 1.12.1
  a| 
 * 支援 RHEL：
 +
-** 相容：10.1 和 9.7。
+** 相容：10.1、9.7 和 9.5。
 ** 建議：10.2、10.0、9.8、9.6、9.4 和 8.10。
 
 
-* 支援 Rocky Linux 10.2、9.8 和 8.10。
+* 支援 Rocky Linux 10.2、10.1、10.0、9.8 和 8.10。
 * 支援 Oracle Linux 10.1 和 9.8，同時支援 rhck 和 uek 核心。
 * 從 ONTAP Mediator 1.12.1 和 ONTAP 9.19.1 開始，設定了 HTTPS 的單一 ONTAP Mediator 執行個體可以同時監控以下組態：
 +
@@ -50,11 +66,11 @@ NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.htm
  a| 
 * 支援 RHEL：
 +
-** 相容：10.1 和 9.7。
+** 相容：10.1、9.7 和 9.5。
 ** 建議：10.2、10.0、9.8、9.6、9.4 和 8.10。
 
 
-* 支援 Rocky Linux 10.2、9.8 和 8.10。
+* 支援 Rocky Linux 10.1、10.0、9.8 和 8.10。
 * 支援 Oracle Linux 10.1 和 9.7，同時支援 rhck 和 uek 核心。
 * 從 ONTAP 9.19.1 和 ONTAP Mediator 1.12 開始，您可以設定在 MetroCluster IP 組態中使用 HTTPS 進行通訊的 ONTAP Mediator。HTTPS 透過使用 SSL/TLS 加密整個工作階段來提高安全性。您可以選擇安裝僅支援 HTTPS 的 ONTAP Mediator。如果使用此安裝方法，則不會安裝 SCST 套件。link:../install/prepare-install.html#https-iscsi-installation["深入瞭解 ONTAP Mediator 的 HTTPS 和 iSCSI 安裝選項"]。
 
@@ -64,8 +80,13 @@ NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.htm
  a| 
 1.11
  a| 
-* 支援 RHEL 10.1、10.0、9.7、9.6、9.4 和 8.10。
-* 支援 Rocky Linux 10.1、9.7 和 8.10。
+* 支援 RHEL：
++
+** 相容：9.5。
+** 建議：10.1、10.0、9.7、9.6、9.4 和 8.10。
+
+
+* 支援 Rocky Linux 10.1、10.0、9.7 和 8.10。
 * 支援 Oracle Linux 10.0 和 9.6，同時支援 rhck 和 uek 核心。
 * 為 MetroCluster IP 組態新增 IPv6 支援。
 * 新增對 fapolicyd 的支援。
@@ -76,8 +97,13 @@ NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.htm
  a| 
 1.10
  a| 
-* 支援 RHEL 10.0、9.6、9.4 和 8.10。
-* 支援 Rocky Linux 10.0、9.6 和 8.10。
+* 支援 RHEL：
++
+** 相容：9.5。
+** 建議：10.0、9.6、9.4 和 8.10。
+
+
+* 支援 Rocky Linux 10.0、9.6、9.4 和 8.10。
 * 將 Python 基礎版本從 Python 3.9 升級到 Python 3.12。
 
 
@@ -88,7 +114,7 @@ NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.htm
  a| 
 * 支援 RHEL：
 +
-** 相容版本：9.3、9.1、8.9、8.7、8.6、8.5 和 8.4。
+** 相容版本：8.9、8.7、8.6、8.5 和 8.4。
 ** 建議：9.5、9.4、9.2、9.0、8.10 和 8.8。
 
 
@@ -105,8 +131,8 @@ NOTE: 如需作業系統與 SCST 版本資訊，請參閱link:support-matrix.htm
  a| 
 * 支援 RHEL：
 +
-** 相容版本：9.3、9.1、8.9、8.7、8.6、8.5 和 8.4。
-** 建議：9.5、9.4、9.2、9.0、8.10 和 8.8。
+** 相容版本：8.9、8.7、8.6、8.5 和 8.4。
+** 建議：9.4、9.2、9.0、8.10 和 8.8。
 
 
 * 支援 Rocky Linux 9.5 和 8.10。

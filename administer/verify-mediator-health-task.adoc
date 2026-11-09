@@ -83,6 +83,10 @@ systemctl status mediator-scst
 
 . 確認 ONTAP Mediator 使用的連接埠：
 +
+
+NOTE: 對於僅限 HTTPS 的安裝，預期只有 31784 連接埠。以下範例中的 3260 連接埠監聽器適用於安裝 SCST 的情況。
+
++
 [source, cli]
 ----
 netstat -anlt | grep -E '3260|31784'

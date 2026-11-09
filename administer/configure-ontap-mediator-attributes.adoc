@@ -18,7 +18,7 @@ summary: 設定 ONTAP Mediator 屬性，包括憑證相關設定和主機端組�
 [[ontap-mediator-configurable-settings]]
 == ONTAP Mediator 可設定的設定
 
-ONTAP Mediator 支援多個可設定的設定。這些設定的預設值提供於一個 `low_space_threshold_mib: 10`唯讀檔案中。該檔案位於：
+ONTAP Mediator 支援多個可設定的設定。這些設定的預設值提供於一個 `ontap_mediator.config.yaml`唯讀檔案中。該檔案位於：
 
 `/opt/netapp/lib/ontap_mediator/ontap_mediator/server_config/ontap_mediator.user_config.yaml`
 

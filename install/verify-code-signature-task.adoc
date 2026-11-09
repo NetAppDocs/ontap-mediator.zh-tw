@@ -59,28 +59,28 @@ NetApp 建議在安裝前驗證 ONTAP Mediator 程式碼簽署。此步驟為可
 
 
  a| 
-`ontap-mediator-1.12.1`
+`ontap-mediator-1.13.0`
  a| 
-版本 1.12 的產品安裝執行檔
+版本 1.13 的產品安裝執行檔
 
 
 
  a| 
-`ontap-mediator-1.12.1.sig`
+`ontap-mediator-1.13.0.sig`
  a| 
 經過 SHA-256 雜湊處理，然後使用 csc-prod 金鑰進行 RSA 簽署的安裝程式簽署
 
 
 
  a| 
-`ontap-mediator-1.12.1.sig.tsr`
+`ontap-mediator-1.13.0.sig.tsr`
  a| 
 OCSCP 用於安裝程式簽署的撤銷請求
 
 
 
  a| 
-`ontap-mediator-1.12.1.tsr`
+`ontap-mediator-1.13.0.tsr`
  a| 
 時間戳記簽署請求檔案
 
@@ -141,7 +141,7 @@ openssl verify -untrusted tsa-prod-chain-ONTAP-Mediator.pem -CApath ${OPENSSLDIR
 +
 如果程式碼簽署檢查憑證或時間戳記憑證已過期或無效，命令將會失敗。請下載較新版本的 ONTAP Mediator。
 
-. 使用關聯的憑證驗證  `ontap-mediator-1.12.1.sig.tsr` 和  `ontap-mediator-1.12.1.tsr` 檔案：
+. 使用關聯的憑證驗證  `ontap-mediator-1.13.0.sig.tsr` 和  `ontap-mediator-1.13.0.tsr` 檔案：
 +
 [role="tabbed-block"]
 ====
@@ -149,14 +149,14 @@ openssl verify -untrusted tsa-prod-chain-ONTAP-Mediator.pem -CApath ${OPENSSLDIR
 --
 [source, cli]
 ----
-openssl ts -verify -data ontap-mediator-1.12.1.sig -in ontap-mediator-1.12.1.sig.tsr -CAfile tsa-prod-chain-ONTAP-Mediator.pem -untrusted tsa-prod-ONTAP-Mediator.pem
+openssl ts -verify -data ontap-mediator-1.13.0.sig -in ontap-mediator-1.13.0.sig.tsr -CAfile tsa-prod-chain-ONTAP-Mediator.pem -untrusted tsa-prod-ONTAP-Mediator.pem
 ----
 --
 .OpenSSL 1.x
 --
 [source, cli]
 ----
-openssl ts -verify -data ontap-mediator-1.12.1 -in ontap-mediator-1.12.1.tsr -CAfile tsa-prod-chain-ONTAP-Mediator.pem -partial_chain
+openssl ts -verify -data ontap-mediator-1.13.0 -in ontap-mediator-1.13.0.tsr -CAfile tsa-prod-chain-ONTAP-Mediator.pem -partial_chain
 ----
 --
 ====
@@ -173,7 +173,7 @@ openssl -dgst -verify
 +
 [source, cli]
 ----
-openssl dgst -sha256 -verify ONTAP-Mediator-production.pub -signature ontap-mediator-1.12.1.sig ontap-mediator-1.12.1
+openssl dgst -sha256 -verify ONTAP-Mediator-production.pub -signature ontap-mediator-1.13.0.sig ontap-mediator-1.13.0
 ----
 
 

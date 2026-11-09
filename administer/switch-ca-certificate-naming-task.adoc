@@ -1,0 +1,60 @@
+---
+permalink: administer/switch-ca-certificate-naming-task.html 
+sidebar: sidebar 
+keywords: mediator, certificate, CA, common name, unique identifier, generate_unique_ca_name, legacy 
+summary: 當 ONTAP Mediator 執行個體必須與無法辨識唯一 CA 識別碼的 ONTAP 版本配對時，將 ONTAP Mediator 切換到舊版固定 CA 憑證通用名稱。 
+---
+= 將 ONTAP Mediator 切換至舊版 CA 憑證通用名稱
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+從 ONTAP Mediator 1.13 開始，自簽署 CA 憑證的通用名稱中包含針對特定安裝的識別碼。如果您的 ONTAP Mediator 執行個體必須與無法識別此識別碼的 ONTAP 版本配對，請切換至舊版固定通用名稱。
+
+預設情況下，ONTAP Mediator CA 憑證的通用名稱中帶有每個安裝的識別碼，例如  `ONTAP Mediator CA 1a2b3c4d`。這可讓您將多個 ONTAP Mediator 執行個體註冊到同一個 ONTAP 叢集，因為 ONTAP 拒絕安裝兩個共享主旨名稱但持有不同金鑰的 CA 憑證。
+
+以下 ONTAP 版本透過精確比對通用名稱來尋找 ONTAP Mediator CA，但無法辨識識別碼：
+
+* ONTAP 9.11.1 及更早版本
+* 早於 9.12.1P15、9.13.1P12、9.14.1P8 和 9.15.1P2 的 ONTAP 修補程式版本
+
+
+如果 ONTAP Mediator 執行個體必須與這些版本之一配對，請使用舊版固定通用名稱。
+
+.關於此任務
+* 在安裝了 ONTAP Mediator 的 Linux 主機上執行此工作。
+* 在舊版通用名稱生效期間，每個 ONTAP 叢集只能註冊一個 ONTAP Mediator 執行個體。
+
+
+.步驟
+. 將以下行新增至  `/opt/netapp/lib/ontap_mediator/ontap_mediator/server_config/ontap_mediator.user_config.yaml` 檔案中。此檔案在 ONTAP Mediator 升級後仍會保留。
++
+`'generate_unique_ca_name': false`
+
+. 重新產生憑證：
++
+[source, cli]
+----
+[root@localhost ~]# cd /opt/netapp/lib/ontap_mediator/ontap_mediator/server_config/; ./make_self_signed_certs.sh overwrite
+----
+. 重新啟動服務：
++
+[source, cli]
+----
+[root@localhost ~]# sudo systemctl restart ontap_mediator
+----
+. 在每個使用自簽名 CA 憑證的配對 ONTAP 叢集上，執行以下操作：
++
+.. 移除 ONTAP 中介器。
+.. 刪除先前安裝的 CA 憑證。
+.. 安裝重新產生的 `root_ca.crt`與 `intermediate.crt`憑證。
+.. 再次新增 ONTAP Mediator。
++
+
+CAUTION: 重新產生金鑰總是會產生新的金鑰，因此您必須先刪除舊的 CA 憑證。如果您將其保留在原處，ONTAP 將保留一個不再簽署伺服器憑證的 CA。較新的 ONTAP 版本也會拒絕安裝替換的 CA 憑證，因為新舊憑證共享相同的主旨名稱。
+
+
+
+

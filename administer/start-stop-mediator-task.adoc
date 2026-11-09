@@ -29,6 +29,10 @@ systemctl stop ontap_mediator
 ----
 . 停止 SCST：
 +
+
+NOTE: 如果您安裝的 ONTAP Mediator 僅支援 HTTPS，請跳過此步驟。
+
++
 [source, cli]
 ----
 systemctl stop mediator-scst
@@ -56,6 +60,10 @@ systemctl disable ontap_mediator mediator-scst
 systemctl enable ontap_mediator mediator-scst
 ----
 . 啟動 SCST：
++
+
+NOTE: 如果您安裝的 ONTAP Mediator 僅支援 HTTPS，請跳過此步驟。
+
 +
 [source, cli]
 ----
