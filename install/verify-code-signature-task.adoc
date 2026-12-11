@@ -124,11 +124,6 @@ openssl ocsp -issuer csc-prod-chain-ONTAP-Mediator.pem -CAfile csc-prod-chain-ON
 
 . 針對本機主機驗證 CSC 的信任鏈和到期日：
 +
-[source, cli]
-----
-openssl verify
-----
-+
 
 NOTE: 來自 PATH 的  `openssl` 版本必須具有有效的  `cert.pem`（非自簽署）。
 
@@ -165,11 +160,6 @@ openssl ts -verify -data ontap-mediator-1.13.0 -in ontap-mediator-1.13.0.tsr -CA
 NOTE: `.tsr` 檔案包含與安裝程式關聯的時間戳記回應和程式碼簽署。處理過程會確認時間戳記具有來自 TSA 的有效簽署，並且您的輸入檔案未發生變更。您的電腦會在本機執行驗證。您不需要存取 TSA 伺服器。
 
 . 驗證簽署是否與金鑰匹配：
-+
-[source, cli]
-----
-openssl -dgst -verify
-----
 +
 [source, cli]
 ----

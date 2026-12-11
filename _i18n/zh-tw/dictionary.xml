@@ -834,7 +834,6 @@
   <block id="26d40bd113f37177261b00ebc25b0a8d" category="paragraph">是的 (9.8)</block>
   <block id="e1b00cf1bcb2d955314fe2ef4af8274c" category="paragraph">是的 (9.7)</block>
   <block id="566f46b059c4de391cee99ce8136e76b" category="paragraph">是的（9.6 和 9.4）</block>
-  <block id="7fca9982db840b682ff1fa91de6f4d50" category="paragraph">是的 (9.5)</block>
   <block id="fcd381c940dd826de21615b02a93e5ac" category="paragraph">是的 (9.4)</block>
   <block id="972aed38f4a8421387e44e9f84512a50" category="paragraph">是的 (9.3)</block>
   <block id="ff9810a447cf239493544dc7cacf0d8b" category="paragraph">是的 (9.2)</block>
@@ -877,8 +876,6 @@
   <block id="b157fc40cc8a93b02f24b6090bc14033" category="list-text">為 MetroCluster IP 組態新增 IPv6 支援。</block>
   <block id="46837ff5597d19a05270b6ca1fa2a504" category="list-text">新增對 fapolicyd 的支援。</block>
   <block id="c8ac2fa8a1351efab1af118900283acf" category="list-text">將 Python 基礎版本從 Python 3.9 升級到 Python 3.12。</block>
-  <block id="118ed9268d9cd782d2d31ba313aad13c" category="list-text">建議：9.5、9.4、9.2、9.0、8.10 和 8.8。</block>
-  <block id="7e63e98b1c2bb4da8e19cd22fbcf38f8" category="list-text">支援 Rocky Linux 9.5 和 8.10。</block>
   <block id="77f43b2671d5490ff8fb4ca358c08f3c" category="list-text">新增用於程式碼簽署驗證的憑證。</block>
   <block id="427ed2152eb68669767965c6995623ff" category="list-text">新增支援使用 <block ref="88e57dba5ad35a846f8226c98dea04cb" prefix=" " category="inline-code"></block> 旗標來略過程式碼簽署檢查。</block>
   <block id="b54bfd24b58f39cbae9ccbfeb57b4a52" category="list-text">安裝程式在偵測到過期的程式碼簽署憑證時會顯示警告。</block>
@@ -1019,4 +1016,5 @@
   <block id="095fd0c0dfcdda2b0da41ce38023a276" category="list-text">相容版本：8.9、8.7、8.6、8.5 和 8.4。</block>
   <block id="47fefe69a20af50fd734f829a6c594fd" category="list-text">建議：9.4、9.2、9.0、8.10 和 8.8。</block>
   <block id="462e7200dd50a7aa434555788b549c95" category="sidebar">切換至舊版 CA 憑證通用名稱</block>
+  <block id="f97b86cd19581dece02910a65217f086" category="list-text">支援 Rocky Linux 8.10。</block>
 </blocks>
